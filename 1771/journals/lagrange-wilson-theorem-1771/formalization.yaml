@@ -1,0 +1,97 @@
+version: "v0.4"
+project:
+  name: "lagrange-wilson-theorem-1771"
+  description: "Lean 4 (v4.36.0) formalization of D\u00e9monstration d\u2019un Th\u00e9or\u00e8me nouveau concernant les nombres premiers"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "D\u00e9monstration d\u2019un Th\u00e9or\u00e8me nouveau concernant les nombres premiers"
+    authors:
+      - "Joseph-Louis Lagrange"
+    id: "lagrange-wilson-theorem-1771"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1771
+    url: "https://fr.wikisource.org/wiki/M%C3%A9moires_extraits_des_recueils_de_l%E2%80%99Acad%C3%A9mie_royale_de_Berlin/D%C3%A9monstration_d%E2%80%99un_Th%C3%A9or%C3%A8me_nouveau_concernant_les_nombres_premiers"
+    source_category: "journals"
+    venue: "Nouveaux Memoires de l'Academie royale des Sciences et Belles-Lettres de Berlin, annee 1771; reprinted in Oeuvres de Lagrange, tome 3"
+    note: "URL is the Wikisource transcription from Oeuvres de Lagrange, tome 3. Public domain in the United States: first published 1771, before 1931 (US copyright term expired)."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.lagrange_wilson_theorem_1771.lemma_2_recurrence"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.corollary_3_esymm"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.theorem_4"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.corollary_1_wilson"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.corollary_1_general_congruence"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.corollary_1_fermat"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.corollary_2_folded"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.corollary_2_four_mul_add_one"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.corollary_2_four_mul_sub_one"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.remark_1_wilson_iff"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.remark_1_odd_criterion"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.remark_1_four_mul_add_one_iff"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.remark_1_four_mul_sub_one_iff"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.remark_2_factorial_difference_identity"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.remark_2_wilson_from_fermat"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.remark_2_wilson_second_proof"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.remark_3_part1"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.remark_3_part2"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.remark_3_part3"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.lagrange_wilson_theorem_1771.remark_3_general"
+      file: "Papers/lagrange_wilson_theorem_1771/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"
